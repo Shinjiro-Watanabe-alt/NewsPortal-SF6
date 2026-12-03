@@ -2,11 +2,11 @@
   {
     "keyword": "ジュリ",
     "score": 160,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "キャミィ",
-    "score": 156,
+    "score": 154,
     "arrow": "down"
   },
   {
@@ -22,7 +22,7 @@
   {
     "keyword": "ザンギエフ",
     "score": 82,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "リュウ",
@@ -46,7 +46,7 @@
   },
   {
     "keyword": "リリー",
-    "score": 60,
+    "score": 61,
     "arrow": "up"
   }
 ]
