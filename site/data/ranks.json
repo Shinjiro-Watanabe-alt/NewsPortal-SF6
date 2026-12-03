@@ -1,12 +1,12 @@
 [
   {
-    "keyword": "キャミィ",
-    "score": 158,
-    "arrow": "flat"
+    "keyword": "ジュリ",
+    "score": 159,
+    "arrow": "up"
   },
   {
-    "keyword": "ジュリ",
-    "score": 153,
+    "keyword": "キャミィ",
+    "score": 158,
     "arrow": "flat"
   },
   {
@@ -20,14 +20,14 @@
     "arrow": "flat"
   },
   {
-    "keyword": "リュウ",
-    "score": 77,
-    "arrow": "flat"
+    "keyword": "ザンギエフ",
+    "score": 81,
+    "arrow": "up"
   },
   {
-    "keyword": "ザンギエフ",
-    "score": 74,
-    "arrow": "flat"
+    "keyword": "リュウ",
+    "score": 78,
+    "arrow": "up"
   },
   {
     "keyword": "春麗",
@@ -45,8 +45,8 @@
     "arrow": "flat"
   },
   {
-    "keyword": "ケン",
-    "score": 56,
-    "arrow": "flat"
+    "keyword": "リリー",
+    "score": 59,
+    "arrow": "up"
   }
 ]
