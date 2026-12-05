@@ -2,12 +2,12 @@
   {
     "keyword": "ジュリ",
     "score": 165,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "キャミィ",
     "score": 145,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "TGS2026",
@@ -20,14 +20,14 @@
     "arrow": "flat"
   },
   {
-    "keyword": "ザンギエフ",
-    "score": 78,
-    "arrow": "up"
-  },
-  {
     "keyword": "リュウ",
     "score": 78,
     "arrow": "flat"
+  },
+  {
+    "keyword": "ザンギエフ",
+    "score": 77,
+    "arrow": "down"
   },
   {
     "keyword": "春麗",
