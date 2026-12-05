@@ -1,8 +1,8 @@
 [
   {
     "keyword": "ジュリ",
-    "score": 165,
-    "arrow": "flat"
+    "score": 166,
+    "arrow": "up"
   },
   {
     "keyword": "キャミィ",
@@ -25,14 +25,14 @@
     "arrow": "flat"
   },
   {
+    "keyword": "ザンギエフ",
+    "score": 77,
+    "arrow": "up"
+  },
+  {
     "keyword": "春麗",
     "score": 77,
     "arrow": "flat"
-  },
-  {
-    "keyword": "ザンギエフ",
-    "score": 76,
-    "arrow": "down"
   },
   {
     "keyword": "ブランカ",
