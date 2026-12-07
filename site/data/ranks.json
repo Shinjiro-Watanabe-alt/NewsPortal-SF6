@@ -21,6 +21,11 @@
   },
   {
     "keyword": "リュウ",
+    "score": 83,
+    "arrow": "up"
+  },
+  {
+    "keyword": "春麗",
     "score": 81,
     "arrow": "up"
   },
@@ -28,11 +33,6 @@
     "keyword": "ザンギエフ",
     "score": 79,
     "arrow": "flat"
-  },
-  {
-    "keyword": "春麗",
-    "score": 79,
-    "arrow": "up"
   },
   {
     "keyword": "ブランカ",
