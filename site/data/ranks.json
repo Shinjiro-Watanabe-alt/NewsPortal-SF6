@@ -7,7 +7,7 @@
   {
     "keyword": "キャミィ",
     "score": 144,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "TGS2026",
@@ -22,7 +22,7 @@
   {
     "keyword": "リュウ",
     "score": 87,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "春麗",
@@ -47,6 +47,6 @@
   {
     "keyword": "ルーク",
     "score": 63,
-    "arrow": "up"
+    "arrow": "flat"
   }
 ]
