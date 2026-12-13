@@ -1,8 +1,8 @@
 [
   {
     "keyword": "ジュリ",
-    "score": 167,
-    "arrow": "flat"
+    "score": 166,
+    "arrow": "down"
   },
   {
     "keyword": "キャミィ",
@@ -21,13 +21,13 @@
   },
   {
     "keyword": "リュウ",
-    "score": 92,
-    "arrow": "flat"
+    "score": 93,
+    "arrow": "up"
   },
   {
     "keyword": "春麗",
     "score": 83,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "ザンギエフ",
@@ -42,11 +42,11 @@
   {
     "keyword": "ブランカ",
     "score": 68,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "ルーク",
-    "score": 65,
-    "arrow": "flat"
+    "score": 66,
+    "arrow": "up"
   }
 ]
