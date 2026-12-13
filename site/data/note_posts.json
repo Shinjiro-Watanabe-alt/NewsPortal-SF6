@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-b043d910e260",
+    "cat": "etc",
+    "title": "ストリートファイター6から考えるゲーム設計 — 格闘ゲームの入口を広げた理由",
+    "summary": "格闘ゲームは、面白いのに始めにくい。そう感じたことがある人は、きっと少なくありません。レバーを倒してボタンを押す。波動拳ひとつ出すだけでも、最初はなかなか安定しない。やっと技が出たと思ったら、相手はもう目の前にいて、気づけば画面の端で一方的…",
+    "source": "note",
+    "source_url": "https://note.com/tamutamu_0312/n/n857a148fcdb3",
+    "time": "2026-12-14T01:13:48+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/349275281/rectangle_large_type_2_66011653809ba1a27bcf4b552eeddabc.png?width=800"
+  },
+  {
     "id": "auto-105256d81eaf",
     "cat": "dev",
     "title": "腱鞘炎と入力デバイス沼｜⑤格ゲー用デバイスで手首の外折れを防ぐ環境づくり",
