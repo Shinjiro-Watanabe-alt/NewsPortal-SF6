@@ -1,5 +1,16 @@
 [
   {
+    "id": "auto-6e312ddd3e37",
+    "cat": "etc",
+    "title": "スト6で4ヶ月ランクマした感想",
+    "summary": "9月7日ダイヤ321700LP。このころには、対戦を続ける中で、自分のプレイについて一つ課題を感じていた。続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/regal_puma2640/n/n31e9e117d790",
+    "time": "2026-12-15T04:15:51+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/349813164/rectangle_large_type_2_521fe33fc3de14bc9d654aefc36fc7f9.png?width=800"
+  },
+  {
     "id": "auto-f11b286092b6",
     "cat": "etc",
     "title": "スト6で３ヶ月ランクマした感想",
@@ -79,7 +90,7 @@
     "id": "auto-31711d5eac6f",
     "cat": "dev",
     "title": "【スト6】エリコン2で一瞬音が途切れてラグる現象への対処法",
-    "summary": "エリコン2（XBOX Elite ワイヤレス コントローラー シリーズ 2）でスト6をプレイしていると、急にエリコン2が音声デバイスとしてWindowsに検出され、ラグやプチフリーズが発生することがあります。以下はその原因である音声デバイス…",
+    "summary": "エリコン2（XBOX Elite ワイヤレス コントローラー シリーズ 2）でスト6をプレイしていると、急にエリコン2が音声デバイスとしてWindowsに検出され、ラグやプチフリーズが発生することがあります。以下はその検出を防ぐための手順で…",
     "source": "note",
     "source_url": "https://note.com/_yeno/n/nddde63a69b41",
     "time": "2026-12-14T19:00:45+09:00",
