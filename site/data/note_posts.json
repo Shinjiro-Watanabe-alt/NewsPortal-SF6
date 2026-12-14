@@ -1,5 +1,26 @@
 [
   {
+    "id": "auto-71b671b532fa",
+    "cat": "koy",
+    "title": "【スト6】キャミィ推しからみたライバル〜ブランカ編〜 キャラ概要・性能・小ネタ",
+    "summary": "キャミィ推しからみた印象・ひとこと 続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/lofty_racoon6283/n/ncaddd584cad4",
+    "time": "2026-12-14T19:12:05+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/349222062/rectangle_large_type_2_b24caa0083c764368e145b4690560ada.png?width=800"
+  },
+  {
+    "id": "auto-31711d5eac6f",
+    "cat": "dev",
+    "title": "【スト6】エリコン2で一瞬音が途切れてラグる現象への対処法",
+    "summary": "エリコン2（XBOX Elite ワイヤレス コントローラー シリーズ 2）でスト6をプレイしていると、急にエリコン2が音声デバイスとしてWindowsに検出され、ラグやプチフリーズが発生することがあります。以下はその原因である音声デバイス…",
+    "source": "note",
+    "source_url": "https://note.com/_yeno/n/nddde63a69b41",
+    "time": "2026-12-14T19:00:45+09:00",
+    "collected": true
+  },
+  {
     "id": "auto-09073b829847",
     "cat": "kyo",
     "title": "【スト6】ティファの技・マテリアシステム徹底考察｜暫定コマンド＆フレーム予想表",

@@ -22,7 +22,7 @@
   {
     "keyword": "リュウ",
     "score": 93,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "春麗",
@@ -35,11 +35,6 @@
     "arrow": "flat"
   },
   {
-    "keyword": "イングリッド",
-    "score": 68,
-    "arrow": "flat"
-  },
-  {
     "keyword": "ブランカ",
     "score": 68,
     "arrow": "flat"
@@ -48,5 +43,10 @@
     "keyword": "ルーク",
     "score": 68,
     "arrow": "flat"
+  },
+  {
+    "keyword": "イングリッド",
+    "score": 67,
+    "arrow": "down"
   }
 ]
