@@ -6,8 +6,8 @@
   },
   {
     "keyword": "キャミィ",
-    "score": 121,
-    "arrow": "flat"
+    "score": 120,
+    "arrow": "down"
   },
   {
     "keyword": "TGS2026",
@@ -47,6 +47,6 @@
   {
     "keyword": "イングリッド",
     "score": 66,
-    "arrow": "down"
+    "arrow": "flat"
   }
 ]
