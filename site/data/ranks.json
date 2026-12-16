@@ -12,7 +12,7 @@
   {
     "keyword": "キャミィ",
     "score": 114,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "豪鬼",
@@ -21,7 +21,7 @@
   },
   {
     "keyword": "春麗",
-    "score": 103,
+    "score": 104,
     "arrow": "up"
   },
   {
@@ -42,11 +42,11 @@
   {
     "keyword": "イングリッド",
     "score": 66,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "ルーク",
     "score": 65,
-    "arrow": "down"
+    "arrow": "flat"
   }
 ]
