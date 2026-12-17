@@ -17,7 +17,7 @@
   {
     "keyword": "豪鬼",
     "score": 106,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "春麗",
@@ -26,8 +26,8 @@
   },
   {
     "keyword": "リュウ",
-    "score": 91,
-    "arrow": "down"
+    "score": 92,
+    "arrow": "up"
   },
   {
     "keyword": "ブランカ",
@@ -37,16 +37,16 @@
   {
     "keyword": "ザンギエフ",
     "score": 70,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "イングリッド",
     "score": 67,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "レバーレス",
     "score": 65,
-    "arrow": "up"
+    "arrow": "flat"
   }
 ]
