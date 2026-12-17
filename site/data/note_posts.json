@@ -1,5 +1,60 @@
 [
   {
+    "id": "auto-6b9c46901b83",
+    "cat": "dev",
+    "title": "Haute42のSOCD設定｜スト6で反則にならない方法",
+    "summary": "※本記事は広告を含みますレバーレスを買って、左右を同時に押したらキャラが止まった。上と下を同時に押したらジャンプした。こうした動きを決めているのが「SOCD」という設定です。Haute42をはじめ、安いレバーレスの多くはGP2040-CEと…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n4828a046acaf",
+    "time": "2026-12-17T13:49:46+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/351031481/rectangle_large_type_2_48b3929fb49f3278e6218b072c280ebb.png?width=800"
+  },
+  {
+    "id": "auto-4a82b12dc043",
+    "cat": "dev",
+    "title": "Wingman FGC VXレビュー｜3機種で迷わない選び方",
+    "summary": "※本記事は広告を含みますBrookのWingmanシリーズは、PS5に正式対応していないアケコンやレバーレスを使えるようにするコンバーターです。ただ、初代のWingman FGC、FGC 2、そして2025年7月に出たFGC VXと3機種が…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n7eb4981938ba",
+    "time": "2026-12-17T13:40:13+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/351028529/rectangle_large_type_2_e81e6d3d2937bd7b42719332f961ce5c.png?width=800"
+  },
+  {
+    "id": "auto-beac6164000b",
+    "cat": "etc",
+    "title": "スト6界隈も色々とあるんだな",
+    "summary": "相変わらず、Xは私のnote更新に多大な貢献をしてくれる。続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/zenryokuojin/n/n9c9bd5a983f0",
+    "time": "2026-12-17T13:09:22+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/351017035/rectangle_large_type_2_0d67abd727cf881d5898441b52e89db1.png?width=800"
+  },
+  {
+    "id": "auto-5791532f11e7",
+    "cat": "dev",
+    "title": "PS5でアケコンが非対応の時の解決法｜Wingman FGC",
+    "summary": "※本記事は広告を含みます安いレバーレスやPC用のアケコンをPS5につないだら、動かなかった。そんなときに使うのが、Brookの「Wingman FGC」です。PS5に正式対応していないアケコンやレバーレスを、PS5の格闘ゲームで使えるように…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n7775a98005ee",
+    "time": "2026-12-17T13:04:40+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/351013897/rectangle_large_type_2_2f6499021e14cfe52e9a4bd767a76a00.jpg?width=800"
+  },
+  {
+    "id": "auto-44da35005215",
+    "cat": "kyo",
+    "title": "スト6 バランス調整 12/17 変更リスト速報｜全32キャラ、まず見る5人",
+    "summary": "12月17日12時、ストリートファイター6のバトル変更リストが公開されました。今回は全32キャラクターが調整対象です。メンテナンスは17時終了予定なので、遊べない時間に「まずどこを見るか」を整理しておきます。わたしもプレイする側として気にな…",
+    "source": "note",
+    "source_url": "https://note.com/magic_quoll7166/n/n068eddcd2076",
+    "time": "2026-12-17T12:33:17+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/351002311/rectangle_large_type_2_b335c8e0bd31c8c9dd3487667f283ba2.jpeg?width=800"
+  },
+  {
     "id": "auto-c3768b78b1fe",
     "cat": "kyo",
     "title": "【スト6】全32キャラが調整対象！ インパクトが「ジャストパリィで反撃されない」新仕様と、ランクマ前に知りたい3つの変更",
