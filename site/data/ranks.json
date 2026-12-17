@@ -16,8 +16,8 @@
   },
   {
     "keyword": "豪鬼",
-    "score": 105,
-    "arrow": "flat"
+    "score": 106,
+    "arrow": "up"
   },
   {
     "keyword": "春麗",
@@ -26,13 +26,8 @@
   },
   {
     "keyword": "リュウ",
-    "score": 92,
-    "arrow": "flat"
-  },
-  {
-    "keyword": "ザンギエフ",
-    "score": 71,
-    "arrow": "flat"
+    "score": 91,
+    "arrow": "down"
   },
   {
     "keyword": "ブランカ",
@@ -40,13 +35,18 @@
     "arrow": "flat"
   },
   {
-    "keyword": "イングリッド",
-    "score": 66,
-    "arrow": "flat"
+    "keyword": "ザンギエフ",
+    "score": 70,
+    "arrow": "down"
   },
   {
-    "keyword": "ルーク",
+    "keyword": "イングリッド",
+    "score": 67,
+    "arrow": "up"
+  },
+  {
+    "keyword": "レバーレス",
     "score": 65,
-    "arrow": "flat"
+    "arrow": "up"
   }
 ]
