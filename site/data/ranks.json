@@ -26,8 +26,8 @@
   },
   {
     "keyword": "リュウ",
-    "score": 93,
-    "arrow": "flat"
+    "score": 94,
+    "arrow": "up"
   },
   {
     "keyword": "ザンギエフ",
@@ -37,7 +37,7 @@
   {
     "keyword": "ブランカ",
     "score": 69,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "イングリッド",
@@ -45,8 +45,8 @@
     "arrow": "flat"
   },
   {
-    "keyword": "レバーレス",
-    "score": 65,
-    "arrow": "flat"
+    "keyword": "リリー",
+    "score": 64,
+    "arrow": "up"
   }
 ]
