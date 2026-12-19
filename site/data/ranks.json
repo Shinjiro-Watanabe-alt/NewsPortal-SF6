@@ -12,7 +12,7 @@
   {
     "keyword": "キャミィ",
     "score": 112,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "豪鬼",
@@ -21,8 +21,8 @@
   },
   {
     "keyword": "春麗",
-    "score": 103,
-    "arrow": "flat"
+    "score": 102,
+    "arrow": "down"
   },
   {
     "keyword": "リュウ",
@@ -46,7 +46,7 @@
   },
   {
     "keyword": "リリー",
-    "score": 66,
-    "arrow": "flat"
+    "score": 67,
+    "arrow": "up"
   }
 ]
