@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-98b114359c70",
+    "cat": "koy",
+    "title": "【スト6】呪いばっかり増えていく。",
+    "summary": "はじめに「誰かの描いた絵のとおりなんてのはまっぴらだ！」私は、そう言う彼の手を、ほとんど迷わず取った。(エドという少年の存在を知ってから『スト6』を買うまでに3日迷ったが、結果的に3年を共に過ごしたことを考えれば、些細な日数だろう)続きをみ…",
+    "source": "note",
+    "source_url": "https://note.com/onion_189/n/n92e44d6f7c95",
+    "time": "2026-12-19T21:17:34+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/352268111/rectangle_large_type_2_83ca48e9efaf9563fb63353403d655ba.png?width=800"
+  },
+  {
+    "id": "auto-c44b4247cddd",
+    "cat": "dev",
+    "title": "無線のアケコンは遅い？ドングルとBluetoothの差",
+    "summary": "※本記事は広告を含みますケーブルなしで使える無線のアケコンやレバーレスが増えてきました。気になるのは、やはり遅延です。海外の計測データベースGamepadlaに、同じ機種を有線・ドングル・Bluetoothで測った数字が載っていたので、まと…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/nf872a64aa235",
+    "time": "2026-12-19T19:39:57+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/352214379/rectangle_large_type_2_8a3e9375d29a16c3bc15273d31d6424a.png?width=800"
+  },
+  {
+    "id": "auto-6474f5d6e3ac",
+    "cat": "dev",
+    "title": "アケコン・レバーレスの遅延比較｜何msなら問題ない？",
+    "summary": "※本記事は広告を含みますアケコンやレバーレスを選ぶとき、「遅延が少ないのはどれ？」が気になる人は多いと思います。ただ、日本語では実際に測った数字がほとんど出回っていません。そこで、海外の計測データベースGamepadlaに載っている数字を、…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n890d52c93966",
+    "time": "2026-12-19T19:30:25+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/352208933/rectangle_large_type_2_cdb05a035e64aa556f23b0d8c33fc9d5.png?width=800"
+  },
+  {
     "id": "auto-a3405ca5b7ba",
     "cat": "dev",
     "title": "HORI NOLVA REACTORを半年使ってみた感想｜レバーレスの長期使用レビュー",
