@@ -2,7 +2,7 @@
   {
     "keyword": "ジュリ",
     "score": 172,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "TGS2026",
@@ -11,8 +11,8 @@
   },
   {
     "keyword": "キャミィ",
-    "score": 111,
-    "arrow": "flat"
+    "score": 112,
+    "arrow": "up"
   },
   {
     "keyword": "豪鬼",
@@ -47,6 +47,6 @@
   {
     "keyword": "リリー",
     "score": 66,
-    "arrow": "up"
+    "arrow": "flat"
   }
 ]
