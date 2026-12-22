@@ -22,7 +22,7 @@
   {
     "keyword": "キャミィ",
     "score": 98,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "リュウ",
@@ -41,12 +41,12 @@
   },
   {
     "keyword": "リリー",
-    "score": 69,
-    "arrow": "flat"
+    "score": 68,
+    "arrow": "down"
   },
   {
-    "keyword": "イングリッド",
+    "keyword": "ルーク",
     "score": 65,
-    "arrow": "down"
+    "arrow": "up"
   }
 ]
