@@ -1,5 +1,60 @@
 [
   {
+    "id": "auto-0108913ecd4e",
+    "cat": "dev",
+    "title": "Steamでアケコンを認識しない時の直し方｜スト6",
+    "summary": "PS5やSwitchでは動くアケコンが、Steam版のスト6だと反応しなかったり、ボタンが二重に入ったりすることがあります。確かめる順番は、アケコン本体のモード、Windows、Steam入力です。手前から見ていくと、どこで止まっているかが…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n140040bf7aee",
+    "time": "2026-12-22T14:49:44+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/353735802/rectangle_large_type_2_cde20e5ed6ea31af20e4101a4ccec9aa.png?width=800"
+  },
+  {
+    "id": "auto-02b3c6783cb3",
+    "cat": "dev",
+    "title": "レバーレスの練習方法｜慣れないジャンプから始める",
+    "summary": "筆者はアケコンからレバーレスに替えた時、親指で押すジャンプに慣れるまで、数週間から1か月かかりました。そこで、この記事の練習もジャンプから始めます。いきなり対戦には出ず、トレーニングモードで「ジャンプ」「歩きとガード」「必殺技」を1つずつ覚…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n635d578b61af",
+    "time": "2026-12-22T14:43:59+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/353733702/rectangle_large_type_2_78b197fc6f58e9162740c6abe35dfaf1.png?width=800"
+  },
+  {
+    "id": "auto-82b0db63f40a",
+    "cat": "dev",
+    "title": "レバーレスのコンバーターおすすめ｜本体と機種で選ぶ",
+    "summary": "※本記事は広告を含みますレバーレスをPS5やSwitch 2で使いたいけど、コンバーター（変換器）の種類が多くて、どれを買えばいいか分からない。間違えて買うと、つないでも動きません。続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/nf669c5428aa1",
+    "time": "2026-12-22T13:56:35+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/353714278/rectangle_large_type_2_cb6e65ddc203521aa33f00e0d897f0bd.png?width=800"
+  },
+  {
+    "id": "auto-7aac8851ad01",
+    "cat": "etc",
+    "title": "ファイティングスティックαのレバー交換｜三和JLFの付け方",
+    "summary": "※本記事は広告を含みますHORIのファイティングスティックαは、標準のHAYABUSAレバーだと斜めが入りにくいと言われることがあります。筆者も、スト6のヴァイパーでハイジャンプキャンセルがやりにくく、三和電子のJLFに替えました。続きをみ…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/nb8f81c0d20a3",
+    "time": "2026-12-22T13:33:59+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/353731721/rectangle_large_type_2_403764e5c7a3645bf0782aa4ab313334.png?width=800"
+  },
+  {
+    "id": "auto-20c7b456c0f5",
+    "cat": "koy",
+    "title": "【PR】モダン操作もあるのに、私はクラシックマノン。『ストリートファイター6』は忙しい大人の格闘ゲーム入門になる？",
+    "summary": "こんにちは、七瀬せいらです🎮格闘ゲームが好きで、平日は短時間だけ遊ぶ私が紹介したいのが『ストリートファイター6』です。私はクラシック操作でマノンを使って遊んでいます✨コマンドを入力して技を出す感覚が好きで、少しずつ上達していくのが楽しいです…",
+    "source": "note",
+    "source_url": "https://note.com/77seseira/n/n1187e7ccb563",
+    "time": "2026-12-22T12:57:44+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/353688924/rectangle_large_type_2_16e45a2416cf14ecfd22d5ade667057c.jpg?width=800"
+  },
+  {
     "id": "auto-7bd6f96c085e",
     "cat": "etc",
     "title": "格ゲーには男性向けエロを共通言語としないコミュニティを形成してほしい",
@@ -30,7 +85,7 @@
     "source_url": "https://note.com/fast_murre7302/n/n994c842604cc",
     "time": "2026-12-22T11:13:43+09:00",
     "collected": true,
-    "thumb": "https://assets.st-note.com/production/uploads/images/353638471/rectangle_large_type_2_2bfa058dddcc3133cb143e2ea81f8b60.png?width=800"
+    "thumb": "https://assets.st-note.com/production/uploads/images/353722923/rectangle_large_type_2_896bd0067305bcc225b0b59c7d3b520b.png?width=800"
   },
   {
     "id": "auto-4863da503bca",
@@ -41,7 +96,7 @@
     "source_url": "https://note.com/fast_murre7302/n/ne690b011b51a",
     "time": "2026-12-22T11:10:30+09:00",
     "collected": true,
-    "thumb": "https://assets.st-note.com/production/uploads/images/353645848/rectangle_large_type_2_1eaebd42da115e7f4203566e6f1cefc9.png?width=800"
+    "thumb": "https://assets.st-note.com/production/uploads/images/353723684/rectangle_large_type_2_895d09570eeac4862a896ac99fd08404.png?width=800"
   },
   {
     "id": "auto-b53685e67f43",
@@ -52,7 +107,7 @@
     "source_url": "https://note.com/fast_murre7302/n/n01d491669b2c",
     "time": "2026-12-22T11:06:49+09:00",
     "collected": true,
-    "thumb": "https://assets.st-note.com/production/uploads/images/353644402/rectangle_large_type_2_388e28dc924906540d933b97c251eb7f.png?width=800"
+    "thumb": "https://assets.st-note.com/production/uploads/images/353723456/rectangle_large_type_2_4f9923dfbadb91433c4c1c7c6dbeb0ea.png?width=800"
   },
   {
     "id": "auto-fbb0a765b005",
@@ -63,7 +118,7 @@
     "source_url": "https://note.com/fast_murre7302/n/nb5180360a07b",
     "time": "2026-12-22T11:03:24+09:00",
     "collected": true,
-    "thumb": "https://assets.st-note.com/production/uploads/images/353642819/rectangle_large_type_2_a12688beb12125ffb3541e44bcc9adb0.png?width=800"
+    "thumb": "https://assets.st-note.com/production/uploads/images/353723204/rectangle_large_type_2_7ac9cbbaa569cfe23cad7af1ead66e05.png?width=800"
   },
   {
     "id": "auto-489060e59c68",
@@ -74,7 +129,7 @@
     "source_url": "https://note.com/fast_murre7302/n/n2f280214d651",
     "time": "2026-12-22T10:20:30+09:00",
     "collected": true,
-    "thumb": "https://assets.st-note.com/production/uploads/images/353633077/rectangle_large_type_2_a0821f2500289f8719f9671ee299cc2e.png?width=800"
+    "thumb": "https://assets.st-note.com/production/uploads/images/353722516/rectangle_large_type_2_5b07482b3dcab60a4314c7c4aeda5a51.png?width=800"
   },
   {
     "id": "auto-fa304af07121",
@@ -85,7 +140,7 @@
     "source_url": "https://note.com/fast_murre7302/n/nd5deee0065c6",
     "time": "2026-12-22T10:04:59+09:00",
     "collected": true,
-    "thumb": "https://assets.st-note.com/production/uploads/images/353633490/rectangle_large_type_2_b212701bef9d12aa062cae2743f9e8e6.png?width=800"
+    "thumb": "https://assets.st-note.com/production/uploads/images/353722290/rectangle_large_type_2_6d441a8d64bb87a41e354505230bea03.png?width=800"
   },
   {
     "id": "auto-936525618248",
@@ -107,7 +162,7 @@
     "source_url": "https://note.com/fast_murre7302/n/n8031c01e1547",
     "time": "2026-12-22T09:41:37+09:00",
     "collected": true,
-    "thumb": "https://assets.st-note.com/production/uploads/images/353607752/rectangle_large_type_2_b0fafd1a6bffee3d9f20f1ae34233f4d.png?width=800"
+    "thumb": "https://assets.st-note.com/production/uploads/images/353734944/rectangle_large_type_2_2e3afbd3a5e4a7c93346e18b4bdbfa22.png?width=800"
   },
   {
     "id": "auto-c82a63f1f2cd",
@@ -376,7 +431,7 @@
     "source_url": "https://note.com/fast_murre7302/n/nf872a64aa235",
     "time": "2026-12-19T19:39:57+09:00",
     "collected": true,
-    "thumb": "https://assets.st-note.com/production/uploads/images/352214379/rectangle_large_type_2_8a3e9375d29a16c3bc15273d31d6424a.png?width=800"
+    "thumb": "https://assets.st-note.com/production/uploads/images/353734256/rectangle_large_type_2_87ea03392df60f5c61d70e1c9d839b93.png?width=800"
   },
   {
     "id": "auto-6474f5d6e3ac",
