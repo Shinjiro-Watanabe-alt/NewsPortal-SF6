@@ -1,5 +1,70 @@
 [
   {
+    "id": "auto-e8cd26b17e23",
+    "cat": "dev",
+    "title": "レバーレスの自作にかかる費用｜市販品より安い？",
+    "summary": "※本記事は広告を含みますレバーレスを自作した人の記録では、部品代だけで約8,600〜10,700円かかっています。はんだごてや工具を新しくそろえると、2万円を超えることもあります。一方で、市販のHaute42 B16は、2026年12月22…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n232b8bc7e508",
+    "time": "2026-12-23T00:22:11+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/354008411/rectangle_large_type_2_c54d0a30be76609b5c580b87a8caa87b.png?width=800"
+  },
+  {
+    "id": "auto-c7a0dd0febf1",
+    "cat": "dev",
+    "title": "レバーレスで指や手が疲れる時の対策",
+    "summary": "ボタンは強く押すほど確実に入る、と思っていませんか。レバーレスのスイッチは、押し始めてから1mmほどで反応します。そこから先は、いくら強く押しても入力は変わりません。指が疲れる原因のひとつは、この「押しすぎ」です。ほかにも、手首の角度、ボタ…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n4603ff60f4a3",
+    "time": "2026-12-23T00:20:20+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/354007553/rectangle_large_type_2_8d384df03662f6573238ba95dd6ca53d.png?width=800"
+  },
+  {
+    "id": "auto-06b5925302fa",
+    "cat": "dev",
+    "title": "Hit Box ULTRAの違い｜V2と旧モデルの見分け方",
+    "summary": "※本記事は広告を含みますHit Box ULTRAのV2は、PS4に対応した代わりに、Xbox Series X|Sで使えなくなりました。大きさも重さも旧モデルと同じなので、名前だけを見て買うと、Xboxで動かない方が届くことがあります。続…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n30088183bb12",
+    "time": "2026-12-23T00:19:01+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/354007072/rectangle_large_type_2_47b815c9f53a75b54d1950374baaa74a.png?width=800"
+  },
+  {
+    "id": "auto-fe52cce9666f",
+    "cat": "dev",
+    "title": "レバーレスのキーキャップ｜外し方とサイズの選び方",
+    "summary": "同じHaute42でも、B16とR16ではスイッチが違い、合うキーキャップの大きさも変わります。買う前に見るのは、スイッチの軸の形と、キャップの直径、高さの3つです。軸が十字（MX互換）なら、MX互換と書かれたキャップの中から大きさの合う物…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n1d74a7d6229c",
+    "time": "2026-12-23T00:12:51+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/354004848/rectangle_large_type_2_5d65e84ebdd384f1fe8b807dcd31bb2f.png?width=800"
+  },
+  {
+    "id": "auto-4925558ca4e5",
+    "cat": "dev",
+    "title": "スト6のアケコン設定｜PS5・PCのボタン割り当て",
+    "summary": "スト6のボタン設定は、アケコンをつないでいてもパッドのボタン名で表示されます。故障でも設定ミスでもありません。変えたい動作を選んでアケコンのボタンを押せば、そのボタンが登録されます。メニューの開き方と、最初に決めておきたい配置を順に説明しま…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n0e22b1ac4954",
+    "time": "2026-12-23T00:10:59+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/353837075/rectangle_large_type_2_9717fce8ff5800043cc5ec593fa744c5.png?width=800"
+  },
+  {
+    "id": "auto-884365e799fa",
+    "cat": "koy",
+    "title": "【スト6】豪鬼 コンボ・起き攻めまとめ",
+    "summary": "豪鬼の汎用コンボ・OD灼火ルート・対空・起き攻めについてのまとめを．豪鬼使いといえばコンボが安いというのを払拭したくて公開に至りました．自分の整理の為に書くので，要所で雑なのは目をつぶってください．随時更新します．※最終更新日：2026/1…",
+    "source": "note",
+    "source_url": "https://note.com/bakkori_kou_fgc/n/n6a84b6f28d18",
+    "time": "2026-12-22T21:58:19+09:00",
+    "collected": true
+  },
+  {
     "id": "auto-6b6e88903d4d",
     "cat": "koy",
     "title": "【スト6】Dゲージ管理を制した者は試合を制す｜最高MR2441のケン使いが解説（2026年12月最新版）",
