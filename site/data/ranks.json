@@ -27,12 +27,12 @@
   {
     "keyword": "リュウ",
     "score": 93,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "ブランカ",
     "score": 73,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "ザンギエフ",
@@ -47,6 +47,6 @@
   {
     "keyword": "ルーク",
     "score": 66,
-    "arrow": "up"
+    "arrow": "flat"
   }
 ]
