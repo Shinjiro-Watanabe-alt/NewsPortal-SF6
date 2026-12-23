@@ -2,7 +2,7 @@
   {
     "keyword": "ジュリ",
     "score": 172,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "TGS2026",
@@ -26,13 +26,13 @@
   },
   {
     "keyword": "リュウ",
-    "score": 94,
+    "score": 93,
     "arrow": "down"
   },
   {
     "keyword": "ブランカ",
-    "score": 72,
-    "arrow": "flat"
+    "score": 73,
+    "arrow": "up"
   },
   {
     "keyword": "ザンギエフ",
@@ -46,7 +46,7 @@
   },
   {
     "keyword": "ルーク",
-    "score": 65,
-    "arrow": "flat"
+    "score": 66,
+    "arrow": "up"
   }
 ]
