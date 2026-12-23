@@ -1,8 +1,8 @@
 [
   {
     "keyword": "ジュリ",
-    "score": 172,
-    "arrow": "flat"
+    "score": 173,
+    "arrow": "up"
   },
   {
     "keyword": "TGS2026",
@@ -30,14 +30,14 @@
     "arrow": "flat"
   },
   {
-    "keyword": "ブランカ",
+    "keyword": "ザンギエフ",
     "score": 73,
-    "arrow": "flat"
+    "arrow": "up"
   },
   {
-    "keyword": "ザンギエフ",
-    "score": 70,
-    "arrow": "flat"
+    "keyword": "ブランカ",
+    "score": 69,
+    "arrow": "down"
   },
   {
     "keyword": "リリー",
