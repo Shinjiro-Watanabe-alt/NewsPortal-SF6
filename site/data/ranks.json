@@ -7,7 +7,7 @@
   {
     "keyword": "TGS2026",
     "score": 119,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "豪鬼",
@@ -32,12 +32,12 @@
   {
     "keyword": "ザンギエフ",
     "score": 76,
-    "arrow": "down"
+    "arrow": "flat"
   },
   {
     "keyword": "ブランカ",
-    "score": 69,
-    "arrow": "flat"
+    "score": 68,
+    "arrow": "down"
   },
   {
     "keyword": "リリー",
