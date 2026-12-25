@@ -16,13 +16,13 @@
   },
   {
     "keyword": "春麗",
-    "score": 103,
-    "arrow": "flat"
+    "score": 102,
+    "arrow": "down"
   },
   {
     "keyword": "リュウ",
-    "score": 94,
-    "arrow": "flat"
+    "score": 93,
+    "arrow": "down"
   },
   {
     "keyword": "キャミィ",
@@ -35,17 +35,17 @@
     "arrow": "flat"
   },
   {
+    "keyword": "ルーク",
+    "score": 68,
+    "arrow": "up"
+  },
+  {
     "keyword": "ブランカ",
     "score": 67,
     "arrow": "flat"
   },
   {
     "keyword": "リリー",
-    "score": 67,
-    "arrow": "flat"
-  },
-  {
-    "keyword": "ルーク",
     "score": 67,
     "arrow": "flat"
   }
