@@ -1,5 +1,71 @@
 [
   {
+    "id": "auto-1b17f17d5469",
+    "cat": "koy",
+    "title": "スト6のテリーの原型は、初代ストリートファイターにいた",
+    "summary": "テリー・ボガードは、SNKの『餓狼伝説』（1991年）の主人公である。2024年9月、『ストリートファイター6』に追加された。原型は、カプコンの初代『ストリートファイター』（1987年）の中にいる。ゲームを始める前の画面で、壁を殴って穴を開…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n6ae60ff1cd27",
+    "time": "2026-12-26T18:00:40+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356064429/rectangle_large_type_2_7653d5549e32b206e4cb960122d3b6d2.png?width=800"
+  },
+  {
+    "id": "auto-3de0d8e43980",
+    "cat": "dev",
+    "title": "レバーレスの一回転の出し方、ジャンプする時の直し方",
+    "summary": "※本記事は広告を含みますレバーレスの一回転は、左・下・右・上の順に1つずつ押し、上と同時か直後にパンチを押せば出ます。ぐるっと回す必要も、斜めを入れる必要もありません。スト6のザンギエフのスクリューパイルドライバーなら、4つの方向がそろえば…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n8c1d57b2c6ab",
+    "time": "2026-12-26T17:52:26+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356060899/rectangle_large_type_2_e359bb044b5830ea955231160212e737.png?width=800"
+  },
+  {
+    "id": "auto-255407e848c2",
+    "cat": "etc",
+    "title": "スト6の離し入力はオンとオフどっち？技が漏れるかで決める",
+    "summary": "必殺技が「出ない」失敗が多い人はオン、「勝手に出る」失敗が多い人はオフ。スト6の離し入力は、減らしたい失敗のほうで決めます。攻撃ボタンを押した時だけでなく、指を離した時にも必殺技の入力を受け付ける設定で、初期設定はオフです。出ない失敗も漏れ…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/ned1eb388a748",
+    "time": "2026-12-26T17:49:50+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356059668/rectangle_large_type_2_e3a38f8b46bdceee8697c3603d82f01f.png?width=800"
+  },
+  {
+    "id": "auto-e44897e731f4",
+    "cat": "koy",
+    "title": "スト6を前面にするとDiscordのマイクが小さくなる。G HUBで見つけた設定差",
+    "summary": "スト6を画面の前面にすると、Discordのマイク入力が小さくなる。デスクトップに戻すと違う。ゲーム中だけ声が小さくなるなら、Discordの入力感度やマイクを買い替える前に、Logicool G HUBのプロファイルを見てほしい。僕の環境…",
+    "source": "note",
+    "source_url": "https://note.com/ample_lemur7447/n/n4c9332585710",
+    "time": "2026-12-26T17:45:23+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356056693/rectangle_large_type_2_2dab539f61d476b6a88df9cf6c46d87a.png?width=800"
+  },
+  {
+    "id": "auto-05983e95d865",
+    "cat": "dev",
+    "title": "レバーレスの斜め抜けを直す方法、波動拳が出ない時の見方",
+    "summary": "「下、右、パンチ」と押したのに、しゃがみパンチや立ちパンチが出る。レバーレスの波動拳で抜けているのは、たいてい真ん中の右下です。右下のボタンはないので、下と右を同時に押している瞬間がないと入りません。直し方は、下を離すのが早いのか、パンチが…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/nc15448584f82",
+    "time": "2026-12-26T17:44:32+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356057198/rectangle_large_type_2_0c3556b6c7cba016a0faa05d2ed96bbc.png?width=800"
+  },
+  {
+    "id": "auto-1084fcff04fb",
+    "cat": "ent",
+    "title": "国内30台だけ。297万円の「Hayabusa Tuned by JURI」、隼と格闘ゲームが本気で組んだ",
+    "summary": "スズキは12月24日、大型二輪車「Hayabusa」とカプコンの人気ゲーム『ストリートファイター6』のコラボレーションモデル「Hayabusa Tuned by JURI」を、国内30台限定で発売すると発表しました。価格は297万円（税込）…",
+    "source": "note",
+    "source_url": "https://note.com/clever_willet823/n/n0a4540aa66a2",
+    "time": "2026-12-26T16:58:36+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356035108/rectangle_large_type_2_41d046a32c472998f0584ea2de9e8225.jpeg?width=800"
+  },
+  {
     "id": "auto-99e835ae6a70",
     "cat": "eve",
     "title": "【今週の格ゲーニュース】12/14〜12/20 主な話題",
@@ -31,6 +97,17 @@
     "time": "2026-12-26T13:36:07+09:00",
     "collected": true,
     "thumb": "https://assets.st-note.com/production/uploads/images/355922497/rectangle_large_type_2_b60e0a14ca255da44dfde9b6aa6070b2.png?width=800"
+  },
+  {
+    "id": "auto-bd247de2d5fe",
+    "cat": "etc",
+    "title": "スト6 リプレイ解析｜勝率と攻防ごとの採点つき動画にします（1件・200円）",
+    "summary": "リプレイIDを送ると、その試合の動画に勝率の動きと攻防ごとの採点を入れて返します。理由を書いたテキスト付録も付きます。1件200円、3件500円、7件1,000円。48時間以内を目安に送ります。続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/sf6keiseilab/n/n32dd55fec4a9",
+    "time": "2026-12-26T11:52:11+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/355885817/rectangle_large_type_2_5334ae00c07c868a7fc262fb49bcb681.png?width=800"
   },
   {
     "id": "auto-2ce275e422fb",

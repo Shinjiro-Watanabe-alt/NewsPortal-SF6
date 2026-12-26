@@ -1,7 +1,7 @@
 [
   {
     "keyword": "ジュリ",
-    "score": 172,
+    "score": 171,
     "arrow": "down"
   },
   {
@@ -32,7 +32,7 @@
   {
     "keyword": "ザンギエフ",
     "score": 77,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "ルーク",
@@ -42,11 +42,11 @@
   {
     "keyword": "リリー",
     "score": 69,
-    "arrow": "up"
+    "arrow": "flat"
   },
   {
     "keyword": "ブランカ",
     "score": 66,
-    "arrow": "down"
+    "arrow": "flat"
   }
 ]
