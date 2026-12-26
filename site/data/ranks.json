@@ -21,8 +21,8 @@
   },
   {
     "keyword": "リュウ",
-    "score": 99,
-    "arrow": "flat"
+    "score": 100,
+    "arrow": "up"
   },
   {
     "keyword": "キャミィ",
@@ -40,12 +40,12 @@
     "arrow": "flat"
   },
   {
-    "keyword": "ブランカ",
-    "score": 67,
-    "arrow": "flat"
+    "keyword": "リリー",
+    "score": 68,
+    "arrow": "up"
   },
   {
-    "keyword": "リリー",
+    "keyword": "ブランカ",
     "score": 67,
     "arrow": "flat"
   }
