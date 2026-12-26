@@ -1,5 +1,70 @@
 [
   {
+    "id": "auto-fa3f0ddaf91e",
+    "cat": "etc",
+    "title": "勝つのは大変、負けるのは簡単",
+    "summary": "実家に帰っていたからほぼ1週間ぶりに格闘ゲーム『ストリートファイター6』を触ったら敗北祭りだった。勝ち進んでいくのは大変なのに、負け落ちていくのはあっという間。続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/shimasho_work/n/na9e23f016e7f",
+    "time": "2026-12-26T23:30:56+09:00",
+    "collected": true
+  },
+  {
+    "id": "auto-d3976fe7f2c6",
+    "cat": "kyo",
+    "title": "【スト6】ランクがスタック・停滞してしまった時はどうするか",
+    "summary": "ランクが停滞してしまった時はランクマに行きたくなくなりますね。そういう時はそこが現時点での貴方の実力という事ですから無理に回す必要は無いです。「今の自分に何が足りていないのか」「治すべき所はどこなのか？」等を考える必要があります。例として『…",
+    "source": "note",
+    "source_url": "https://note.com/masaguru0/n/n34e60c8193ff",
+    "time": "2026-12-26T23:03:28+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356205481/rectangle_large_type_2_ff5aa1211e64915d48ec2e4888e0b10d.png?width=800"
+  },
+  {
+    "id": "auto-364e4184eb25",
+    "cat": "dev",
+    "title": "🎮【ゲーム業界最新ニュース12月26日】任天堂がPUXを子会社化！雷電I・II・DXコレクション発表、ガンダムバトオペ2にGファイター参戦",
+    "summary": "年末のゲーム業界は、新作発表だけでなく、開発体制の強化や名作タイトルの復刻、オンラインゲームの運営改善など、2027年につながる動きが出ています。本日の注目は、任天堂による画像認識技術企業PUXの子会社化です。ゲームソフトを直接発表したニュ…",
+    "source": "note",
+    "source_url": "https://note.com/jupestar61/n/n00214cdc4e62",
+    "time": "2026-12-26T22:38:26+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356213577/rectangle_large_type_2_f8a5f664e1ef55e431fbfddbef8e4180.jpg?width=800"
+  },
+  {
+    "id": "auto-e061e45d5138",
+    "cat": "etc",
+    "title": "悪魔×最新AI×スト6＝最高にロック！聖飢魔Ⅱの新曲MV『押忍-Os-』が提示した“人間らしさ”とは",
+    "summary": "こんにちは！今日も今日とてAI関連のニュースを追いかけていたのですが、先ほど飛び込んできた国内のエンタメニュースに思わず二度見してしまいました。なんと、あの聖飢魔Ⅱが新曲『押忍-Os-』の活動絵巻（ミュージックビデオ）を公開したのですが、そ…",
+    "source": "note",
+    "source_url": "https://note.com/aik7/n/n71f868fcc6a0",
+    "time": "2026-12-26T22:21:40+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356204972/rectangle_large_type_2_18eebc1f4e4c3a9ae0703dc08d3f38c4.png?width=800"
+  },
+  {
+    "id": "auto-7798ec618268",
+    "cat": "dev",
+    "title": "レバーレスを自作してみて感じたこと5点",
+    "summary": "自作レバーレスをこれまで8つ作りました。・積層薄型×3(内1つはキーボード型)・薄い箱型×3(内2つは手間傾斜あり)・箱型×2(三和などのアケコンボタンが使えるやつ)他にも、アケコン(レバー)×1、PadBoxタイプ×1(試作段階)などを作…",
+    "source": "note",
+    "source_url": "https://note.com/gaku_16/n/nf59a4fc6e275",
+    "time": "2026-12-26T21:35:18+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356174354/rectangle_large_type_2_022ef6fc2f2bbba1f4969d09c006ff28.jpeg?width=800"
+  },
+  {
+    "id": "auto-91fc8c177605",
+    "cat": "koy",
+    "title": "【SF6 マノン】12月17日調整まとめ｜弱ロン・ポワンの攻め継続と強デガジェの新コンボ",
+    "summary": "こんにちは。今回は、2026年12月17日に行われたマノンのバランス調整について、動画の内容を簡潔にまとめていきます。続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/radiowave777/n/n4a4bdcb2168b",
+    "time": "2026-12-26T21:30:00+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356157985/rectangle_large_type_2_706479db1073aa59b84d122cb1a88089.png?width=800"
+  },
+  {
     "id": "auto-8dc4fe9eebdc",
     "cat": "koy",
     "title": "【スト6】マノン使い、負けた日こそ1つだけ決める。高身長男子の振り返りメモ",
