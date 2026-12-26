@@ -1,5 +1,60 @@
 [
   {
+    "id": "auto-8500aa9eab75",
+    "cat": "dev",
+    "title": "レバーレスの溜めキャラのコツ、前を押す前に後ろを離す",
+    "summary": "レバーレスのガイルで、後ろをしばらく押し続ける「溜め」からソニックブームを出したつもりが、ただのパンチになる。溜めた長さが足りているなら、まず疑うのは、後ろのボタンを離すのが遅いことです。大会に合わせた設定のレバーレスでは、左と右を一緒に押…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/nbececaededd5",
+    "time": "2026-12-26T07:18:09+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/355770025/rectangle_large_type_2_95c7c83080d0cf9a2e4edf018eb5f538.png?width=800"
+  },
+  {
+    "id": "auto-0d13e5a773f2",
+    "cat": "koy",
+    "title": "スト6のヒット確認ができない時は、16フレーム以上の技から",
+    "summary": "リュウのしゃがみ中Kが当たったのを見て、必殺技に切り替えられる時間は12フレーム、0.2秒しかありません。攻略サイトのゴジラインは、人が確認できるのは16〜17フレーム、プロでも現実的には15フレームまでと書いています。いくら練習してもでき…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n08214f57842a",
+    "time": "2026-12-26T07:16:32+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/355769352/rectangle_large_type_2_6fac7c562540931a9f92def82c289d59.png?width=800"
+  },
+  {
+    "id": "auto-22ed82722b78",
+    "cat": "kyo",
+    "title": "スト6の「入力遅延の軽減」はON、PS5はVRRも確認",
+    "summary": "スト6の「入力遅延の軽減」をONにすると、ボタンを押してから画面が動くまでの待ち時間が短くなります。ただし通常のPS5では、それだけでは足りません。もう1つ効くのがVRRです。画面の書き換えをゲームに合わせる機能で、使わないと約100ms（…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n1ed060a1fbb4",
+    "time": "2026-12-26T07:13:03+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/355768031/rectangle_large_type_2_555a1384be17307e3cae9218fe76be66.png?width=800"
+  },
+  {
+    "id": "auto-8ee55315789d",
+    "cat": "etc",
+    "title": "格ゲー用モニターは24インチ前後、PS5ならVRR対応を選ぶ",
+    "summary": "※本記事は広告を含みますスト6をPS5で遊ぶなら、240Hzの高いモニターでなくても足ります。対戦は60fps（1秒に60コマ）で固定されていて、120Hzと240Hzの遅延の差は、画面の下側で測っても6ms（0.006秒）でした。続きをみ…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/nc7ce273f1a23",
+    "time": "2026-12-26T07:08:51+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/355766544/rectangle_large_type_2_f2bbe476595fcc02be0dfd82e4f66716.png?width=800"
+  },
+  {
+    "id": "auto-858b23e35857",
+    "cat": "etc",
+    "title": "スト6のキーボード設定とボタン配置、PS5で使えない理由",
+    "summary": "※本記事は広告を含みますキーボードでスト6を遊べるのは、PC（Steam）版だけです。PS5にキーボードをつなぐと文字は打てますが、対戦の操作には使えません。続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n7a62809c0ddd",
+    "time": "2026-12-26T07:06:51+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/355765783/rectangle_large_type_2_e480ea3af4d33ba9bc1f3f73978489fc.png?width=800"
+  },
+  {
     "id": "auto-26758bc1d4ab",
     "cat": "dev",
     "title": "レバーレスコントローラー「PWS R14」を発売日から使い倒したレビュー｜左手OneFRAME×右手Blaze Sparkの最適解",
