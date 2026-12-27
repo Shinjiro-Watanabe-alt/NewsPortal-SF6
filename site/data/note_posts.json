@@ -1,5 +1,38 @@
 [
   {
+    "id": "auto-a580a631ba77",
+    "cat": "ent",
+    "title": "こういう考え方があるから格闘ゲームの裾野が広がらない",
+    "summary": "相変わらずXは私のnote更新に多大な貢献をしてくれる。今日もスト6界隈で興味深い投稿を見つけた。格闘ゲームは一部の才能ある人のためのゲームであり才能のない自分はやってはいけなかったという内容である。さらにモダン操作が嫌われる理由について本…",
+    "source": "note",
+    "source_url": "https://note.com/zenryokuojin/n/nada04bf1bfbf",
+    "time": "2026-12-27T18:17:34+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356658860/rectangle_large_type_2_0565ea5e5e5e0f3f3d5a4dbcd96d3731.jpg?width=800"
+  },
+  {
+    "id": "auto-09b85d364074",
+    "cat": "kyo",
+    "title": "スト6のバーンアウトは前歩きで早く回復、跳ぶと倍かかる",
+    "summary": "ドライブゲージを6本とも使い切ると、バーンアウトになります。ここで怖がって後ろへ跳び続けると、戻るまでの時間がおよそ倍に延びます。発売前の体験版（2023年5月）で、動きごとに測った記録です。続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/ne0eb28be103f",
+    "time": "2026-12-27T17:47:16+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356641871/rectangle_large_type_2_38ef381961bc60e491c867e2d7517cf3.png?width=800"
+  },
+  {
+    "id": "auto-67b0c2020ff3",
+    "cat": "kyo",
+    "title": "スト6のジャストパリィはガード方向も入れる、狙うのは3場面",
+    "summary": "タイミングは合っているはずなのに、普通のパリィになる。その時は、レバーを見直します。2025年6月の更新から、打撃をジャストパリィするには、ガードと同じ方向を入れながら押すことが条件になりました。それより前の攻略記事や動画には、この条件が出…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n670022240080",
+    "time": "2026-12-27T17:45:39+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356640929/rectangle_large_type_2_17d23c9e7c53d2da100f4cb2ed70547a.png?width=800"
+  },
+  {
     "id": "auto-43897d12d643",
     "cat": "etc",
     "title": "ストリートファイター6｜天井液晶1000Gの狙い目は600Gから？ FB3スルー天井・リセット通常B以上も含めて考察 スマスロ 天井期待値 狙い目 やめどき リセット恩恵",
@@ -232,13 +265,13 @@
   {
     "id": "auto-95eca976f64b",
     "cat": "etc",
-    "title": "スト6 リプレイ解析｜形勢の動きと攻防ごとの採点つき動画にします（7件パック・1,000円）",
+    "title": "スト6 リプレイ解析｜形勢の動きと攻防ごとの採点つき動画にします（1件・200円）",
     "summary": "リプレイIDを送ると、その試合の動画に形勢の動きと攻防ごとの採点を入れて返します。理由を書いたテキスト付録も付きます。1件200円、3件500円、7件1,000円。48時間以内を目安に送ります。まずデモ動画を見てください：https://y…",
     "source": "note",
-    "source_url": "https://note.com/sf6keiseilab/n/n7285de4de45e",
-    "time": "2026-12-26T11:53:17+09:00",
+    "source_url": "https://note.com/sf6keiseilab/n/n32dd55fec4a9",
+    "time": "2026-12-26T11:52:11+09:00",
     "collected": true,
-    "thumb": "https://assets.st-note.com/production/uploads/images/356146484/rectangle_large_type_2_c7be6986e7a13ad43b6a141d2cb4ca91.png?width=800"
+    "thumb": "https://assets.st-note.com/production/uploads/images/356144936/rectangle_large_type_2_8fcf21066099417e762bc808da93721e.png?width=800"
   },
   {
     "id": "auto-bd247de2d5fe",
