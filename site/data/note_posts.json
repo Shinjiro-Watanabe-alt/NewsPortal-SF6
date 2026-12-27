@@ -1,5 +1,60 @@
 [
   {
+    "id": "auto-723271dd2eb4",
+    "cat": "etc",
+    "title": "スト6におけるAI活用を本気で考える その①リプレイ解析アプリを開発する",
+    "summary": "背景続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/kimumu9973/n/n13c1da64a4bb",
+    "time": "2026-12-28T01:29:18+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356855359/rectangle_large_type_2_d63200247d33854e0d533c3814d28de2.png?width=800"
+  },
+  {
+    "id": "auto-3569925eb127",
+    "cat": "dev",
+    "title": "【3本目】レバーレスの総額計算ツール、28通りを安い順に比べる",
+    "summary": "本体10,399円のHaute42 B16に7,980円の変換器を足すと、18,379円。ここにケーブルや部品が加わると、いくらになるか。28通りの総額を安い順に並べ、店で見た今日の値段に入れ替えられるツールです。スマホのブラウザで開きます…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n877bd934f785",
+    "time": "2026-12-28T00:39:10+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356871508/rectangle_large_type_2_d834fd1e182e2ff9a5654c51489c39e7.png?width=800"
+  },
+  {
+    "id": "auto-b325a0b4fe09",
+    "cat": "dev",
+    "title": "【2本目】レバーレスの買い間違い8つ、注文前に型番で見分ける",
+    "summary": "「NOLVA」で検索して、いちばん安い物を買う。届いた箱に「for Windows PC」とあれば、PS5では使えません。名前は同じでも、PS5版はSPF-049、PC版はHPC-082という別の商品です。防げる買い間違いは、この8つ続きを…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n95f89a2ad53e",
+    "time": "2026-12-28T00:34:32+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356858023/rectangle_large_type_2_c260d0ee508336a519c2d8d1758c1a31.png?width=800"
+  },
+  {
+    "id": "auto-7151a3116de9",
+    "cat": "dev",
+    "title": "【1本目】PS5で使えるレバーレス28通り、変換器まで足した総額表",
+    "summary": "PS5に挿すだけのHORI NOLVAは16,140円。本体が10,399円のHaute42 B16は、PS5用の変換器（7,980円）を足すと18,379円になります。本体の値段だけでは、どちらが安く済むか決まりません（2026年12月2…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/nb3775e0f3fe7",
+    "time": "2026-12-28T00:33:34+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356870818/rectangle_large_type_2_d8b2f12b0cfc6eff0c536c23d66be017.png?width=800"
+  },
+  {
+    "id": "auto-81b36967676d",
+    "cat": "dev",
+    "title": "👊拳の記憶！ストリートファイター",
+    "summary": "拳の記憶、時代（とき）を越えて、​1987年、薄暗いゲームセンターの片隅で、一つの小さな革命が産声を上げた。『ストリートファイター』筐体の前には、当時としては異例の6つのボタンが並んでいた。弱・中・強のパンチとキック。そしてレバーを回し、弾…",
+    "source": "note",
+    "source_url": "https://note.com/queen1919rainor/n/n8de4fbbbe355",
+    "time": "2026-12-27T23:58:13+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/356847480/rectangle_large_type_2_7709ce0071513a48b01bf2717808f838.jpeg?width=800"
+  },
+  {
     "id": "auto-2ef24e43b615",
     "cat": "ent",
     "title": "スト6 画面端 バーンアウト 3秒で試合が決まる理由｜年末年始の観戦ポイント",
