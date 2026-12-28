@@ -1,5 +1,47 @@
 [
   {
+    "id": "auto-3568dd390ec4",
+    "cat": "etc",
+    "title": "スト6｜レジェンド帯で一番点数が伸びた行動TOP10",
+    "summary": "レジェンド帯の試合で、どの行動のあとに形勢が大きく動いたかを集計しました。続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/sf6keiseilab/n/n530572862870",
+    "time": "2026-12-29T00:14:59+09:00",
+    "collected": true
+  },
+  {
+    "id": "auto-e75312455e37",
+    "cat": "etc",
+    "title": "スト6 リプレイの見直し方｜1試合で数えるのは3つだけ",
+    "summary": "リプレイを見返しても、どこが悪かったか分からない。そういうときは、全部を見ようとしないでください。見る場所を3つに絞って、回数を数えるだけで十分です。続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/sf6keiseilab/n/n7ec3a72fe6bd",
+    "time": "2026-12-29T00:13:31+09:00",
+    "collected": true
+  },
+  {
+    "id": "auto-a09b435b801f",
+    "cat": "kyo",
+    "title": "【SF6日記】中足ラッシュのコンボを考える",
+    "summary": "現在MR1664今使っているのが、中足ラッシュ&gt;下強P&gt;強P&gt;強アロー1958dm、前ステ+11F、投げ間合い、シミー可打撃の起き攻めとしては前ステ&gt;下強P持続当てで+9Fなので強Pが繋がる。続きをみる",
+    "source": "note",
+    "source_url": "https://note.com/takeya_bu_yaketa/n/n8641754b27c1",
+    "time": "2026-12-28T22:56:24+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/357396163/rectangle_large_type_2_2456c0d9e476d359420f483f49771805.png?width=800"
+  },
+  {
+    "id": "auto-6ad14554f5e0",
+    "cat": "dev",
+    "title": "スト6を始めた人が最初の1台で迷う理由｜パッド・レバーレス・レバーの3方式、置き場所と音で決める",
+    "summary": "最初の1台は置き場所で決めたほうが失敗しにくい。見るのは置き場所、夜の音、慣れ直しの期間だ。結論一覧：OCTA Proは机を広げない、NOLVA Reactorは夜に静かに練習できる、ファイティングスティックαは場所を取ってレバーを覚える。…",
+    "source": "note",
+    "source_url": "https://note.com/spx3a/n/ne1131c66ddc3",
+    "time": "2026-12-28T21:32:21+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/357348648/rectangle_large_type_2_9a9ae4e33c452ec5debfc850432faf01.png?width=800"
+  },
+  {
     "id": "auto-fb8b8dff6f6e",
     "cat": "dev",
     "title": "レバーレス操作方法のコツ｜指のポジションを変えたら操作精度が改善した話",
