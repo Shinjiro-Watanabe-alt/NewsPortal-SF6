@@ -1,5 +1,49 @@
 [
   {
+    "id": "auto-d6389a9a60e9",
+    "cat": "koy",
+    "title": "スト6の柔道とは？投げが続く仕組みと抜け方",
+    "summary": "画面端で投げられ、起き上がったらまた投げられる。スト6で「柔道」と呼ばれるのは、この投げのくり返しです。スト5で、リュウが画面端の相手に背負い投げを続けた様子から広まった呼び名とされています。投げをきちんと重ねられると、小技を連打しても抜け…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n623eecbe5dfe",
+    "time": "2027-01-01T17:41:44+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/359839891/rectangle_large_type_2_eaebf93e954c1de6277e61e117df8cc1.png?width=800"
+  },
+  {
+    "id": "auto-736e6013ba6b",
+    "cat": "kyo",
+    "title": "スト6のバクステグラとは？投げと打撃への対処法",
+    "summary": "バクステグラは、バックステップの入力に投げ抜けを重ねて、打撃・投げ・様子見の3つをまとめて防ぐ守り方です。スト5で使われた技術で、防御を細かく整理している攻略サイトのgamingpedantは、スト6ではできなくなったと書いています。スト5…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/n6bdc4ccc9b3f",
+    "time": "2027-01-01T17:40:17+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/359839052/rectangle_large_type_2_c9eebc26b77950eb6a9e4dee1883fed1.png?width=800"
+  },
+  {
+    "id": "auto-95c61615132d",
+    "cat": "dev",
+    "title": "アケコンは何ゴミ？粗大ごみになる機種の見分け方",
+    "summary": "大阪市や世田谷区では、A4サイズに近い薄型レバーレスは家庭ごみの日に出せて、大きなレバー付きは粗大ごみです。分かれ目は、長い辺が30cmを超えるかどうかです。Haute42のT16 PROは29.6cmなので、ぎりぎり粗大ごみになりません。…",
+    "source": "note",
+    "source_url": "https://note.com/fast_murre7302/n/nfd8e7897c171",
+    "time": "2027-01-01T17:38:39+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/359838185/rectangle_large_type_2_7e6612d2ddfd83bf8c0130a01a70869b.png?width=800"
+  },
+  {
+    "id": "auto-3b8d3b154dc2",
+    "cat": "dev",
+    "title": "スト6でレバーレスの方向キーだけ効かない。壊れたと思う前にD-pad設定を見よう",
+    "summary": "攻撃ボタンは全部反応するのに、急に歩けない。しゃがめない。レバーレスコントローラーでスト6を遊んでいるとき、こんな症状が出たら、まず方向入力の「出力先」を確認してほしいです。ボタンが押せることと、ゲームが期待する入力として届くことは別だから…",
+    "source": "note",
+    "source_url": "https://note.com/ample_lemur7447/n/n6e5d26c49521",
+    "time": "2027-01-01T17:28:19+09:00",
+    "collected": true,
+    "thumb": "https://assets.st-note.com/production/uploads/images/359831952/rectangle_large_type_2_4170b9ec3259ec4d41736bd6728a5e68.png?width=800"
+  },
+  {
     "id": "auto-a36fd6df40e8",
     "cat": "dev",
     "title": "スト6アケコン選び、最初に見るのはレバーかレバーレスかじゃない。対応機種で3台に絞る",
@@ -57,7 +101,7 @@
     "id": "auto-8ce65def28ef",
     "cat": "koy",
     "title": "【スト6】JP コンボまとめ #SF6_JP",
-    "summary": "※SA2絡みのコンボは別途記事を作成予定2026年12月31日 作成続きをみる",
+    "summary": "※SA2絡みのコンボは別途記事を作成予定2026年1月1日 補足説明の追記など微修正2026年12月31日 作成続きをみる",
     "source": "note",
     "source_url": "https://note.com/dos236236/n/n67ed283418bb",
     "time": "2026-12-31T23:06:09+09:00",
